@@ -1,0 +1,32 @@
+table{
+    font-family: Helvetica, sans-serif;
+    border-collapse: collapse;
+    border-width: 1px;
+    border-style: solid;
+    border-color: black
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0, 4px, 20px;
+    margin: 20px;
+    text-align: center;
+}
+
+th{
+    background: linear-gradient(to bottom, #333, #000);
+    text-transform: uppercase;
+    font-weight: 800;
+    background-color: #2f575d;
+    color: #ffffff;
+    padding: 18px;
+}
+
+tr:hover {
+    background-color: gold;
+    transform: scale(1.01);
+    transition: 0.2s;
+}
+
+td:nth-child(4) {
+    text-align: right: 50px;
+    padding-right: 50px;
+}
